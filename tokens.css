@@ -1,0 +1,83 @@
+/* ==========================================================================
+   MERIDIAN JOURNEYS — 3-Layer Design Tokens (v2.0)
+   Typography: Cormorant Garamond (soft old-style serif) + Spartan (warm sans)
+   Themes: travertine-day (default) | sandstone-dusk | aegean-night
+   ========================================================================== */
+
+:root,
+[data-theme="travertine-day"] {
+  --bg: #F9F6F0;
+  --bg-alt: #F2EDE3;
+  --surface: #FFFFFF;
+  --surface-soft: #F5F1E9;
+  --fg: #232629;
+  --fg-muted: #585D61;
+  --border: rgba(35, 38, 41, 0.12);
+  --border-strong: rgba(35, 38, 41, 0.22);
+  --accent: #3C5E6B;
+  --accent-hover: #2E4B56;
+  --accent-soft: rgba(60, 94, 107, 0.11);
+  --accent-fg: #FAF8F4;
+  --warm: #B57C4E;
+  --warm-soft: rgba(181, 124, 78, 0.14);
+  --veil: #F6F2EA;
+  --header-bg: rgba(249, 246, 240, 0.90);
+  --shadow-sm: 0 8px 24px rgba(35, 38, 41, 0.05);
+  --shadow-md: 0 18px 44px rgba(35, 38, 41, 0.08);
+}
+
+[data-theme="sandstone-dusk"] {
+  --bg: #F1EAE0;
+  --bg-alt: #E8DFD2;
+  --surface: #FAF7F1;
+  --surface-soft: #EFE7DB;
+  --fg: #29231E;
+  --fg-muted: #5F544A;
+  --border: rgba(41, 35, 30, 0.13);
+  --border-strong: rgba(41, 35, 30, 0.24);
+  --accent: #7E5739;
+  --accent-hover: #65442B;
+  --accent-soft: rgba(126, 87, 57, 0.12);
+  --accent-fg: #FBF8F3;
+  --warm: #4D6A68;
+  --warm-soft: rgba(77, 106, 104, 0.14);
+  --veil: #ECE3D6;
+  --header-bg: rgba(241, 234, 224, 0.92);
+  --shadow-sm: 0 8px 24px rgba(41, 35, 30, 0.06);
+  --shadow-md: 0 18px 44px rgba(41, 35, 30, 0.09);
+}
+
+[data-theme="aegean-night"] {
+  --bg: #14191D;
+  --bg-alt: #1A2026;
+  --surface: #1F262D;
+  --surface-soft: #262F38;
+  --fg: #F0ECE4;
+  --fg-muted: #B4BDC4;
+  --border: rgba(240, 236, 228, 0.13);
+  --border-strong: rgba(240, 236, 228, 0.25);
+  --accent: #8EB8C4;
+  --accent-hover: #A6CBD6;
+  --accent-soft: rgba(142, 184, 196, 0.15);
+  --accent-fg: #12181C;
+  --warm: #D4A176;
+  --warm-soft: rgba(212, 161, 118, 0.16);
+  --veil: #12171B;
+  --header-bg: rgba(20, 25, 29, 0.90);
+  --shadow-sm: 0 10px 28px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 22px 48px rgba(0, 0, 0, 0.36);
+}
+
+:root {
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body: 'Spartan', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+  --ease-meridian: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 220ms;
+  --dur-med: 460ms;
+  --dur-slow: 720ms;
+  --container: 1180px;
+}
